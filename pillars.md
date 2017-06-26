@@ -6,7 +6,8 @@ There is a top file.
 The default location for the pillar is in ```/srv/pillar```.  
 The pillar location can be configured via the ```pillar_roots``` option inside the master configuration file.  
 
-The configuration file for the salt-master is located at ```/etc/salt/master``` by default:
+master configuration file: 
+The configuration file for the salt-master is located at ```/etc/salt/master``` by default
 ```
 # more /etc/salt/master 
 ...
