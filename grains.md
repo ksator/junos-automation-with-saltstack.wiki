@@ -1,6 +1,4 @@
-## grains: 
-
-Junos facts are stored in grains
+## Junos facts are stored in grains
 
 ### junos facts
 
