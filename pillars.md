@@ -1,11 +1,11 @@
-Pillars are user defined variables.
-
-sls files.  
-There is a top file.  
+Pillars are user defined variables: 
+- sls files. 
+- There is a top file.  
+- default location for the pillar is in ```/srv/pillar```. 
+- The pillar location can be configured via the ```pillar_roots``` option inside the master configuration file.  
 
 master configuration file:  
 The configuration file for the salt-master is located at ```/etc/salt/master``` by default.  
-The default location for the pillar is in ```/srv/pillar```. The pillar location can be configured via the ```pillar_roots``` option inside the master configuration file.  
 
 ```
 # more /etc/salt/master 
