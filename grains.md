@@ -146,7 +146,7 @@ ex4200-7:
     out:
         True
 ```
-### Return all of the minion's grains
+### Return all of the grains
 ```
 # salt ex4200-7 grains.items
 ex4200-7:
