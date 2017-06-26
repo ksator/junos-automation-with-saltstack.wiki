@@ -1,6 +1,6 @@
 ## Junos facts are stored in grains
 
-### junos facts
+### Displays the facts gathered during the connection
 
 ```
 # salt ex4200-7 junos.facts
