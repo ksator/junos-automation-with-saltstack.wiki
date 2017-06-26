@@ -1,6 +1,7 @@
 Pillars are user defined variables: 
 - sls files. 
-- There is a top file.  
+- There is a top file.
+  - top.sls file map minions to sls files. 
 - default location for the pillar is in ```/srv/pillar```. 
 - The pillar location can be configured via the ```pillar_roots``` option inside the master configuration file.  
 
