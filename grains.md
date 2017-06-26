@@ -146,7 +146,7 @@ ex4200-7:
     out:
         True
 ```
-### Junos facts are stored in grains
+### Return all of the minion's grains
 ```
 # salt ex4200-7 grains.items
 ex4200-7:
