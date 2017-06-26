@@ -1,3 +1,5 @@
+Grains are static information collected from the minions.
+
 ## Junos facts are stored in grains
 
 ### Displays the facts gathered during the connection
@@ -144,6 +146,43 @@ ex4200-7:
     out:
         True
 ```
+Available grains can be listed by using ```grains.ls```:
+```
+### salt ex4200-7 grains.ls
+ex4200-7:
+    - cpuarch
+    - dns
+    - gpus
+    - hwaddr_interfaces
+    - id
+    - junos_facts
+    - kernel
+    - kernelrelease
+    - locale_info
+    - machine_id
+    - master
+    - mem_total
+    - nodename
+    - num_gpus
+    - os
+    - os_family
+    - osarch
+    - osfinger
+    - osfullname
+    - osrelease
+    - osrelease_info
+    - path
+    - ps
+    - pythonexecutable
+    - pythonpath
+    - pythonversion
+    - saltpath
+    - saltversion
+    - saltversioninfo
+    - virtual
+    - zmqversion
+ ```
+
 ### Return all of the grains
 ```
 # salt ex4200-7 grains.items
